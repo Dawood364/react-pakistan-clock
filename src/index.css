@@ -1,0 +1,36 @@
+.Text_Center{
+  text-align: center;
+}
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  background: linear-gradient(-45deg, #ff7e5f, #feb47b, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  font-size: 18px;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.Time{
+  margin-top: 10px;
+}
+body{
+background: linear-gradient(135deg, #232526, #414345);
+}
